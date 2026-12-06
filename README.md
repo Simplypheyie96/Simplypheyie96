@@ -57,17 +57,15 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 **[Flyleaf](https://flyleaf.cc)**: a private journal for your reading life. Everything stays on your device, and it works offline. When a book has no cover, it makes one.
 
-**[Flyleaf Press](https://press.flyleaf.cc)**: turns long book reviews into cards that look printed, so you can share the whole review. It has ten card styles and monthly collages.
+**[Bookprint](https://press.flyleaf.cc)**: turns long book reviews into cards that look printed, so you can share the whole review. It has ten card styles and monthly collages.
 
-**[Flyleaf eReader](https://read.flyleaf.cc)**: reads EPUB, MOBI, AZW3, FB2, PDF and more. Your library, highlights and notes stay on the device.
+**[Octavo](https://read.flyleaf.cc)**: reads EPUB, MOBI, AZW3, FB2, PDF and more. Your library, highlights and notes stay on the device.
 
 **[SDA Hymnal](https://sdahymnal.vercel.app)**: both SDA hymnals in one app. It has 695 hymns, the 225 worship aids other apps leave out, and 691 recordings. The 278 Yorùbá hymns link to their English versions, so switching language keeps you on the same song. It works offline on a phone in the pew or a projector at the front.
 
 **[VibeCafe](https://vibecafe.vercel.app)**: a lofi space where you mix your own atmosphere from nine scenes and layers of ambient sound, with playlists from four services.
 
 **[html-to-figma](https://github.com/Simplypheyie96/html-to-figma)**: a Figma plugin that turns any webpage into editable Figma frames.
-
-**IQvote**: a voting tool the BrainDAO product team uses. The repo is private, so ask me for a walkthrough.
 
 **[feyidesigns.com](https://feyidesigns.com)**: my portfolio. Its lofi music is generated in the browser, so the site ships no audio files.
 
@@ -167,7 +165,7 @@ More of my design work is written up at **[feyidesigns.com](https://feyidesigns.
 
 <!--START_SECTION:activity-->
 1. 🌾 Shipped **Naija Farm**, a Nigerian farming game, live at [naijafarm.feyidesigns.com](https://naijafarm.feyidesigns.com)
-2. 📚 Kept shipping updates to **Flyleaf**, **Flyleaf Press**, **Flyleaf eReader** and **SDA Hymnal**
+2. 📚 Kept shipping updates to **Flyleaf**, **Bookprint**, **Octavo** and **SDA Hymnal**
 3. 📝 Rewrote this profile
 <!--END_SECTION:activity-->
 
