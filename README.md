@@ -36,25 +36,23 @@ const feyikemi = {
   role        : "Lead Product Designer",
   workplace   : "IQ.wiki (BrainDAO)",
   since       : 2021,
-  identity    : "Left-handed designer — where empathy meets craft. 🖊️",
+  identity    : "Left-handed designer 🖊️",
   does        : "Designs complex products, then ships them herself",
   aiCraft     : {
-    design    : "AI-native product design — LLM interaction models, " +
+    design    : "AI-native product design: LLM interaction models, " +
                 "agentic UX & intelligent interfaces",
-    shipped   : ["SOPHIA — AI editor for IQ.wiki"],
+    shipped   : ["SOPHIA, AI editor for IQ.wiki"],
     tooling   : "Fluent with AI agents: Claude Code · Cursor AI · Copilot"
   },
   building    : ["Naija Farm (3D browser game)", "Offline-first PWAs",
                 "Design systems", "Figma plugins"],
   skills      : {
     design  : ["Figma", "UX Research", "Prototyping", "Design Systems"],
-    handsOn : ["HTML", "CSS"],
-    directs : ["Frontend builds", "Offline-first architecture", "Deploys"],
     decides : ["What ships", "What gets cut", "How it should behave"],
     tools   : ["Git", "Vercel", "Claude Code", "Notion", "FigJam"]
   },
-  funFact     : "Left-handed in a right-handed world — " +
-                "it's why I design for everyone 🌍",
+  funFact     : "Left-handed in a right-handed world, " +
+                "which is why I design for everyone 🌍",
   portfolio   : "https://feyidesigns.com"
 };
 ```
@@ -63,17 +61,15 @@ const feyikemi = {
 
 ## 🙋🏽‍♀️ About
 
-I became curious about design long before I knew what product design was. Growing up left-handed made me constantly notice how everyday experiences — from classroom chairs to simple tools — were often designed without certain users in mind. That curiosity eventually evolved into a passion for creating products that feel intuitive, accessible, and genuinely thoughtful.
+I became curious about design long before I knew what product design was. Growing up left-handed made me constantly notice how everyday things, from classroom chairs to simple tools, were often designed without certain users in mind. That curiosity turned into designing products that feel intuitive, accessible and thoughtful.
 
 Today, I design complex digital products with a focus on clarity, structure, and usability. I enjoy working through ambiguity, simplifying complex systems, and shaping experiences that feel intuitive without sacrificing depth.
 
-I also build and ship my own products. Naija Farm, Flyleaf, SDA Hymnal and VibeCafe are mine. I designed them, built them, and shipped them. They are live and people use them. I am always looking for a new challenge.
+I also build and ship my own products. Naija Farm, Flyleaf, SDA Hymnal and VibeCafe are mine. I designed them, built them, and shipped them. They are live and people use them.
 
-I write the HTML and CSS by hand. The framework code I build with AI agents. I direct that work. I do not type it.
+On each of them I make the product calls. What the product is for. What it must never do. Which features earn their complexity. Whether an offline app should trust the network. When a font licence makes a typeface unusable.
 
-The judgement is mine. What the product is for. What it must never do. Which features earn their complexity. Whether an offline app should trust the network. When a font licence makes a typeface unusable. An agent builds what I ask for. Deciding what to ask for is the work.
-
-Two things get confused, so I separate them. I **use** AI in my workflow. I also **design** AI products. That second one is its own discipline. It means deciding how much control a person keeps, what the machine may do unattended, and how someone checks output they did not write. SOPHIA is the public example.
+Two things get confused, so I separate them. I **use** AI in my workflow. I also **design** AI products. That second one is its own discipline. It means deciding how much control a person keeps, what the machine may do unattended, and how someone checks output they did not write.
 
 ---
 
@@ -89,21 +85,21 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 ### Also shipped
 
-**[Flyleaf](https://flyleaf.cc)** — a private journal for your reading life. Local-first: no account, no server, nothing leaving your device. Book covers resolve from open catalogues with an original generated jacket when no real one exists. Installs as a PWA on Android and iOS, works fully offline.
+**[Flyleaf](https://flyleaf.cc)**: a private journal for your reading life. Local-first: no account, no server, nothing leaving your device. Book covers resolve from open catalogues with an original generated jacket when no real one exists. Installs as a PWA on Android and iOS, works fully offline.
 
-**[Flyleaf Press](https://press.flyleaf.cc)** — write long book reviews and share them whole, as printed-looking cards that split to a second page at a paragraph boundary. Ten card styles, monthly collages, fully offline.
+**[Flyleaf Press](https://press.flyleaf.cc)**: write long book reviews and share them whole, as printed-looking cards that split to a second page at a paragraph boundary. Ten card styles, monthly collages, fully offline.
 
-**[Flyleaf eReader](https://read.flyleaf.cc)** — opens EPUB, MOBI, AZW3, FB2, PDF and more, paginated by default. Library, positions, highlights and notes stay on the device.
+**[Flyleaf eReader](https://read.flyleaf.cc)**: opens EPUB, MOBI, AZW3, FB2, PDF and more, paginated by default. Library, positions, highlights and notes stay on the device.
 
-**[SDA Hymnal](https://sdahymnal.vercel.app)** — both hymnals in one app. 920 entries (695 hymns + 225 worship aids every other app leaves out), 691 recordings, and 278 Yorùbá hymns cross-referenced to their English counterparts so switching language keeps the song, and the number changes with it. Built for a phone in the pew, a laptop, and a projector at the front of the hall. Fully offline.
+**[SDA Hymnal](https://sdahymnal.vercel.app)**: both hymnals in one app. 920 entries (695 hymns + 225 worship aids every other app leaves out), 691 recordings, and 278 Yorùbá hymns cross-referenced to their English counterparts so switching language keeps the song, and the number changes with it. Built for a phone in the pew, a laptop, and a projector at the front of the hall. Fully offline.
 
-**IQvote** — internal voting platform in real use by the BrainDAO product team. Private repo; ask me for a walkthrough.
+**IQvote**: an internal voting platform in real use by the BrainDAO product team. Private repo; ask me for a walkthrough.
 
-**[html-to-figma](https://github.com/Simplypheyie96/html-to-figma)** — Figma plugin that imports any webpage as editable Figma frames. Tooling for other designers.
+**[html-to-figma](https://github.com/Simplypheyie96/html-to-figma)**: a Figma plugin that imports any webpage as editable Figma frames. Tooling for other designers.
 
-**[VibeCafe](https://vibecafe.vercel.app)** — a lofi space where you compose your own atmosphere. Nine scenes, freely mixable ambient layers, playlist support across four services.
+**[VibeCafe](https://vibecafe.vercel.app)**: a lofi space where you compose your own atmosphere. Nine scenes, freely mixable ambient layers, playlist support across four services.
 
-**[feyidesigns.com](https://feyidesigns.com)** — this portfolio. 5,000+ hand-written lines of CSS, a serverless Goodreads feed that is edge-cached and falls back to baked-in values so the card is never empty or wrong, and generative lofi synthesised in the Web Audio API so the site ships zero audio assets.
+**[feyidesigns.com](https://feyidesigns.com)**: my portfolio. 5,000+ hand-written lines of CSS, a serverless Goodreads feed that is edge-cached and falls back to baked-in values so the card is never empty or wrong, and generative lofi synthesised in the Web Audio API so the site ships zero audio assets.
 
 ---
 
@@ -238,12 +234,12 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 ## 🎨 Design work
 
-The engineering above is half of it. The design half lives at **[feyidesigns.com](https://feyidesigns.com)** — nine case studies. Some of what I've designed:
+The engineering above is half of it. The design half lives at **[feyidesigns.com](https://feyidesigns.com)**, with nine case studies. Some of what I've designed:
 
 | Project | What it is |
 |---|---|
-| **IQ.wiki** | The world's largest blockchain and crypto encyclopedia. Four years leading its design across search, articles, market experiences and editorial infrastructure. |
-| **SOPHIA** | A crypto-native AI editor. Three editing modes — Manual, AI Assisted, Auto Generate — so editors set their own level of AI involvement. |
+| **IQ.wiki** | The world's largest blockchain and crypto encyclopedia. Five years leading its design across search, articles, market experiences and editorial infrastructure. |
+| **SOPHIA** | A crypto-native AI editor. Three editing modes (Manual, AI Assisted, Auto Generate) so editors set their own level of AI involvement. |
 | **[Flyleaf](https://flyleaf.cc)** | A private journal for your reading life, designed local-first from the start: no account, no server, nothing leaves the device. Every screen was made for a phone with no signal, then built and shipped by me. |
 | **AetherDex** | A privacy-focused cross-chain DEX spanning Ethereum, Solana and Injective, organised so nine major feature areas coexist without overwhelming anyone. |
 
@@ -273,7 +269,7 @@ The engineering above is half of it. The design half lives at **[feyidesigns.com
   &nbsp;&nbsp;&nbsp;
   <img src="https://media.giphy.com/media/HRFIrUfUjqOfn9trLh/giphy.gif" width="250" alt="Blackpink Lisa" />
   <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2800&pause=1400&color=A855F7&center=true&vCenter=true&width=540&lines=Let%27s+build+something+unforgettable+together;Open+to+design+%26+AI+product+collaborations;Find+me+on+LinkedIn+%E2%80%94+let%27s+connect;Explore+my+portfolio+%E2%86%92+feyidesigns.com;Designing+thoughtfully%2C+building+intentionally;Reach+out+%E2%80%94+I%27d+love+to+hear+from+you" alt="Let's connect" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2800&pause=1400&color=A855F7&center=true&vCenter=true&width=540&lines=Let%27s+build+something+unforgettable+together;Open+to+design+%26+AI+product+collaborations;Find+me+on+LinkedIn;Explore+my+portfolio+%E2%86%92+feyidesigns.com;Designing+thoughtfully%2C+building+intentionally;Reach+out%2C+I%27d+love+to+hear+from+you" alt="Let's connect" />
 </div>
 
 <br/>
@@ -285,7 +281,7 @@ The engineering above is half of it. The design half lives at **[feyidesigns.com
 |  _| | |___  | |  | || . \| |___| |  | || |
 |_|   |_____| |_| |___|_|\_\_____|_|  |_|___|
 
-[~]: End of profile. Thanks for stopping by — now let's make something together.
+[~]: End of profile. Thanks for stopping by.
 ```
 
 
