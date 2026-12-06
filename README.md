@@ -1,6 +1,5 @@
-<!-- HERO BANNER -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Simplypheyie96/Simplypheyie96/main/assets/banner.gif" width="100%" alt="tech banner" />
+  <img src="https://raw.githubusercontent.com/Simplypheyie96/Simplypheyie96/main/assets/banner.gif" width="100%" alt="Banner" />
 </div>
 
 <br/>
@@ -9,11 +8,11 @@
 <tr>
 <td width="60%" valign="middle">
 
-<h3>Hey there! This is Feyikemi Mabel 👋🏽😊</h3>
+<h2>Hi, I'm Feyikemi 👋🏽</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A855F7&center=false&vCenter=true&width=600&lines=Software+Designer+%C3%97+Design+Engineer;Lead+Product+Designer+at+IQ.wiki;I+design+complex+products.+I+also+build+my+own.;Apps+that+work+with+no+signal+and+no+account;I+design+AI+products.+I+do+not+just+use+AI." alt="Typing SVG" />
+I'm a software designer. I make things for screens: products, apps, games and small tools that do one job well. I care about how something looks and feels as much as how it works, and I like a design with some personality that still gets out of the way.
 
-<br/><br/>
+I work at BrainDAO, and I design and ship my own apps on the side.
 
 <a href="https://feyidesigns.com"><img src="https://img.shields.io/badge/Portfolio-a855f7?style=flat&logo=safari&logoColor=white" /></a>
 &nbsp;
@@ -25,118 +24,85 @@
 
 </td>
 <td width="40%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/3sDaYbHuv8ypgZCcjG/200w.gif" width="300" alt="anime girl coder" />
+  <img src="https://media.giphy.com/media/3sDaYbHuv8ypgZCcjG/200w.gif" width="300" alt="Anime girl at a computer" />
 </td>
 </tr>
 </table>
 
-```javascript
-const feyikemi = {
-  title       : "Software Designer & Design Engineer",
-  role        : "Lead Product Designer",
-  workplace   : "IQ.wiki (BrainDAO)",
-  since       : 2021,
-  identity    : "Left-handed designer 🖊️",
-  does        : "Designs complex products, then ships them herself",
-  aiCraft     : {
-    design    : "AI-native product design: LLM interaction models, " +
-                "agentic UX & intelligent interfaces",
-    shipped   : ["SOPHIA, AI editor for IQ.wiki"],
-    tooling   : "Fluent with AI agents: Claude Code · Cursor AI · Copilot"
-  },
-  building    : ["Naija Farm (3D browser game)", "Offline-first PWAs",
-                "Design systems", "Figma plugins"],
-  skills      : {
-    design  : ["Figma", "UX Research", "Prototyping", "Design Systems"],
-    decides : ["What ships", "What gets cut", "How it should behave"],
-    tools   : ["Git", "Vercel", "Claude Code", "Notion", "FigJam"]
-  },
-  funFact     : "Left-handed in a right-handed world, " +
-                "which is why I design for everyone 🌍",
-  portfolio   : "https://feyidesigns.com"
-};
-```
+---
+
+## At work
+
+I've worked at BrainDAO since 2022, across different products. I design web journeys, and I try to give each one a useful place to begin and a clear path to keep going. Right now I'm shaping early journeys for financial products in digital banking, prediction markets and peer-to-peer trading.
+
+I've also spent a lot of that time on [IQ.wiki](https://iq.wiki), the crypto encyclopedia: search, articles, market pages and the editorial tools behind them. I designed SOPHIA, its AI editor, where editors choose how much the AI does. They can write by hand, get suggestions, or let it draft the page.
+
+Designing an AI product is its own job. You decide how much control a person keeps, what the machine can do on its own, and how someone checks work they didn't write.
+
+I also work on design systems across BrainDAO's products.
 
 ---
 
-## 🙋🏽‍♀️ About
+## Things I've shipped
 
-I became curious about design long before I knew what product design was. Growing up left-handed made me constantly notice how everyday things, from classroom chairs to simple tools, were often designed without certain users in mind. That curiosity turned into designing products that feel intuitive, accessible and thoughtful.
+All of these are live.
 
-Today, I design complex digital products with a focus on clarity, structure, and usability. I enjoy working through ambiguity, simplifying complex systems, and shaping experiences that feel intuitive without sacrificing depth.
+### [Naija Farm](https://naijafarm.feyidesigns.com)
 
-I also build and ship my own products. Naija Farm, Flyleaf, SDA Hymnal and VibeCafe are mine. I designed them, built them, and shipped them. They are live and people use them.
+A free Nigerian farming game that runs in the browser on a phone or a computer. You don't need a download or an account to start. Plant ugu, maize, yam, cassava and rice, raise catfish, poultry, goats and cattle, and turn your harvest into garri, feed and ogi. Then take a danfo, keke or okada to the market and haggle with traders. It has fifty levels, helpers, machines and new land to unlock, and you can visit other farmers, trade with them and send gifts. Every character is a 3D figure built in code, and you style your own farmer. It's listed on Oya Jam, and iOS and Android builds are coming.
 
-On each of them I make the product calls. What the product is for. What it must never do. Which features earn their complexity. Whether an offline app should trust the network. When a font licence makes a typeface unusable.
+**[Play Naija Farm](https://naijafarm.feyidesigns.com)**
 
-Two things get confused, so I separate them. I **use** AI in my workflow. I also **design** AI products. That second one is its own discipline. It means deciding how much control a person keeps, what the machine may do unattended, and how someone checks output they did not write.
+### More
 
----
+**[Flyleaf](https://flyleaf.cc)**: a private journal for your reading life. Everything stays on your device, and it works offline. When a book has no cover, it makes one.
 
-## 🚀 What I've shipped
+**[Flyleaf Press](https://press.flyleaf.cc)**: turns long book reviews into cards that look printed, so you can share the whole review. It has ten card styles and monthly collages.
 
-I designed and shipped each of these. All are live.
+**[Flyleaf eReader](https://read.flyleaf.cc)**: reads EPUB, MOBI, AZW3, FB2, PDF and more. Your library, highlights and notes stay on the device.
 
-### ⭐ Featured: [Naija Farm](https://naijafarm.feyidesigns.com)
+**[SDA Hymnal](https://sdahymnal.vercel.app)**: both SDA hymnals in one app. It has 695 hymns, the 225 worship aids other apps leave out, and 691 recordings. The 278 Yorùbá hymns link to their English versions, so switching language keeps you on the same song. It works offline on a phone in the pew or a projector at the front.
 
-A free Nigerian farming game that runs in the browser on a phone or a computer. No download, no account needed to start. Plant ugu, maize, yam, cassava and rice. Raise catfish, poultry, goats and cattle. Build factories for garri, feed and ogi. Then ride a danfo, keke or okada to the market and haggle with traders over what you grew. Fifty levels, farm helpers, machines and new land as you grow. You can visit other farmers, chat in the forum, swap goods and send gifts. Everyone in the world is a 3D figure built in code, each with their own face, build, outfit and hair, and you style your own farmer. It's also listed on Oya Jam. iOS and Android store builds are on the way.
+**[VibeCafe](https://vibecafe.vercel.app)**: a lofi space where you mix your own atmosphere from nine scenes and layers of ambient sound, with playlists from four services.
 
-**[▶ Play Naija Farm](https://naijafarm.feyidesigns.com)**
+**[html-to-figma](https://github.com/Simplypheyie96/html-to-figma)**: a Figma plugin that turns any webpage into editable Figma frames.
 
-### Also shipped
+**IQvote**: a voting tool the BrainDAO product team uses. The repo is private, so ask me for a walkthrough.
 
-**[Flyleaf](https://flyleaf.cc)**: a private journal for your reading life. Local-first: no account, no server, nothing leaving your device. Book covers resolve from open catalogues with an original generated jacket when no real one exists. Installs as a PWA on Android and iOS, works fully offline.
-
-**[Flyleaf Press](https://press.flyleaf.cc)**: write long book reviews and share them whole, as printed-looking cards that split to a second page at a paragraph boundary. Ten card styles, monthly collages, fully offline.
-
-**[Flyleaf eReader](https://read.flyleaf.cc)**: opens EPUB, MOBI, AZW3, FB2, PDF and more, paginated by default. Library, positions, highlights and notes stay on the device.
-
-**[SDA Hymnal](https://sdahymnal.vercel.app)**: both hymnals in one app. 920 entries (695 hymns + 225 worship aids every other app leaves out), 691 recordings, and 278 Yorùbá hymns cross-referenced to their English counterparts so switching language keeps the song, and the number changes with it. Built for a phone in the pew, a laptop, and a projector at the front of the hall. Fully offline.
-
-**IQvote**: an internal voting platform in real use by the BrainDAO product team. Private repo; ask me for a walkthrough.
-
-**[html-to-figma](https://github.com/Simplypheyie96/html-to-figma)**: a Figma plugin that imports any webpage as editable Figma frames. Tooling for other designers.
-
-**[VibeCafe](https://vibecafe.vercel.app)**: a lofi space where you compose your own atmosphere. Nine scenes, freely mixable ambient layers, playlist support across four services.
-
-**[feyidesigns.com](https://feyidesigns.com)**: my portfolio. 5,000+ hand-written lines of CSS, a serverless Goodreads feed that is edge-cached and falls back to baked-in values so the card is never empty or wrong, and generative lofi synthesised in the Web Audio API so the site ships zero audio assets.
+**[feyidesigns.com](https://feyidesigns.com)**: my portfolio. Its lofi music is generated in the browser, so the site ships no audio files.
 
 ---
 
-## 🌙 Currently
+## Case studies
+
+More of my design work is written up at **[feyidesigns.com](https://feyidesigns.com)**, including AetherDex, a privacy-focused exchange across Ethereum, Solana and Injective. My free Figma community files are at [figma.com/@simplypheyie](https://figma.com/@simplypheyie).
+
+---
+
+## Right now
 
 <table border="0" cellpadding="12" cellspacing="0" width="100%">
 <tr>
   <td width="400" valign="top">📚 <b>Reading</b><br/><!-- CURRENTLY-READING:START -->*Bed of Roses* · 70%<!-- CURRENTLY-READING:END --></td>
-  <td width="400" valign="top">🧠 <b>Exploring</b><br/>Local-first architecture &amp; offline sync</td>
+  <td width="400" valign="top">🧠 <b>Learning</b><br/>Local-first apps and offline sync</td>
 </tr>
 <tr>
   <td width="400" valign="top">🎮 <b>Playing</b><br/>Where Wind Meets</td>
-  <td width="400" valign="top">🎬 <b>Watching</b><br/>Movies &amp; shows</td>
+  <td width="400" valign="top">🎧 <b>Listening</b><br/><a href="https://open.spotify.com/user/dxfxgedku8ipye2ah5diwvxm1">Spotify</a> · <a href="https://music.apple.com/profile/Feyikemi_M">Apple Music</a></td>
 </tr>
 </table>
 
-<sub><i>📚 Reading updates automatically from <a href="https://pagebound.co/users/Simplypheyie">Pagebound</a> every day</i></sub>
-
----
-
-## 🎵 Now Playing
+<sub><i>Reading updates daily from <a href="https://pagebound.co/users/Simplypheyie">Pagebound</a>.</i></sub>
 
 <div align="center">
-
 <a href="https://open.spotify.com/user/dxfxgedku8ipye2ah5diwvxm1">
-  <img src="https://spotify-now-playing-sable.vercel.app/api/now-playing?v=2" width="450" alt="Spotify Now Playing" />
+  <img src="https://spotify-now-playing-sable.vercel.app/api/now-playing?v=2" width="450" alt="Now playing on Spotify" />
 </a>
-
-<a href="https://music.apple.com/profile/Feyikemi_M"><img src="https://img.shields.io/badge/Apple_Music-my_profile-FA243C?style=flat&logo=apple-music&logoColor=white" /></a>
-
 </div>
-
-<sub><i>🎧 Updates live on every page load from Spotify · <a href="https://music.apple.com/profile/Feyikemi_M">Apple Music profile</a></i></sub>
 
 ---
 
-## 📚 Bookshelf
+## Bookshelf
 
 **Design & craft**
 
@@ -166,7 +132,7 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 ---
 
-## 🌍 My World
+## Outside work
 
 <table border="0" cellpadding="12" cellspacing="0" width="100%">
 <tr>
@@ -185,7 +151,7 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 ---
 
-## 🛠️ What I work in
+## What I use
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -197,7 +163,13 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 ---
 
-## 📊 GitHub Stats
+## Recent activity
+
+<!--START_SECTION:activity-->
+1. 🌾 Shipped **Naija Farm**, a Nigerian farming game, live at [naijafarm.feyidesigns.com](https://naijafarm.feyidesigns.com)
+2. 📚 Kept shipping updates to **Flyleaf**, **Flyleaf Press**, **Flyleaf eReader** and **SDA Hymnal**
+3. 📝 Rewrote this profile
+<!--END_SECTION:activity-->
 
 <table border="0" cellspacing="8" cellpadding="0" width="100%">
 <tr>
@@ -208,71 +180,26 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 </tr>
 </table>
 
----
-
-## 🎮 Pac-Man eats my contributions
-
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Simplypheyie96/Simplypheyie96/output/pacman-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Simplypheyie96/Simplypheyie96/output/pacman.svg" />
-  <img alt="pac-man contribution graph" src="https://raw.githubusercontent.com/Simplypheyie96/Simplypheyie96/output/pacman-dark.svg" width="100%" />
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Simplypheyie96/Simplypheyie96/output/pacman-dark.svg" width="100%" />
 </picture>
 </div>
 
 ---
 
-## ⚡ Recent Activity
+## Say hi
 
-<!--START_SECTION:activity-->
-1. 🌾 Shipped **Naija Farm**, a Nigerian farming game, live at [naijafarm.feyidesigns.com](https://naijafarm.feyidesigns.com)
-2. 📚 Kept shipping updates to **Flyleaf**, **Flyleaf Press**, **Flyleaf eReader** and **SDA Hymnal**
-3. 📝 Refreshed this profile
-<!--END_SECTION:activity-->
-
----
-
-## 🎨 Design work
-
-The engineering above is half of it. The design half lives at **[feyidesigns.com](https://feyidesigns.com)**, with nine case studies. Some of what I've designed:
-
-| Project | What it is |
-|---|---|
-| **IQ.wiki** | The world's largest blockchain and crypto encyclopedia. Five years leading its design across search, articles, market experiences and editorial infrastructure. |
-| **SOPHIA** | A crypto-native AI editor. Three editing modes (Manual, AI Assisted, Auto Generate) so editors set their own level of AI involvement. |
-| **[Flyleaf](https://flyleaf.cc)** | A private journal for your reading life, designed local-first from the start: no account, no server, nothing leaves the device. Every screen was made for a phone with no signal, then built and shipped by me. |
-| **AetherDex** | A privacy-focused cross-chain DEX spanning Ethereum, Solana and Injective, organised so nine major feature areas coexist without overwhelming anyone. |
-
-<sub>Also: design systems across BrainDAO's products. Free community files at <a href="https://figma.com/@simplypheyie">figma.com/@simplypheyie</a>.</sub>
-
----
-
-## 🤝 Connect with me
-
-<a href="https://www.linkedin.com/in/feyikemi/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://twitter.com/Simplypheyie">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-</a>
-<a href="https://feyidesigns.com">
-  <img src="https://img.shields.io/badge/Portfolio-a855f7?style=for-the-badge&logo=safari&logoColor=white" />
-</a>
-<a href="https://github.com/Simplypheyie96">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
+Open to design and AI product work. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/feyikemi/) or [Twitter](https://twitter.com/Simplypheyie).
 
 <div align="center">
-  <img src="https://media.giphy.com/media/ZSZTGUtpQr0u7cfveB/giphy.gif" width="250" alt="squishy slime" />
+  <br/>
+  <img src="https://media.giphy.com/media/ZSZTGUtpQr0u7cfveB/giphy.gif" width="250" alt="Squishy slime" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://media.giphy.com/media/HRFIrUfUjqOfn9trLh/giphy.gif" width="250" alt="Blackpink Lisa" />
-  <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2800&pause=1400&color=A855F7&center=true&vCenter=true&width=540&lines=Let%27s+build+something+unforgettable+together;Open+to+design+%26+AI+product+collaborations;Find+me+on+LinkedIn;Explore+my+portfolio+%E2%86%92+feyidesigns.com;Designing+thoughtfully%2C+building+intentionally;Reach+out%2C+I%27d+love+to+hear+from+you" alt="Let's connect" />
+  <img src="https://media.giphy.com/media/HRFIrUfUjqOfn9trLh/giphy.gif" width="250" alt="Lisa from Blackpink" />
 </div>
-
-<br/>
 
 ```
  _____ _______   _____ _  _______ __  __ ___
@@ -283,7 +210,3 @@ The engineering above is half of it. The design half lives at **[feyidesigns.com
 
 [~]: End of profile. Thanks for stopping by.
 ```
-
-
-
-
