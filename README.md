@@ -65,7 +65,7 @@ A free Nigerian farming game that runs in the browser on a phone or a computer. 
 
 **[VibeCafe](https://vibecafe.vercel.app)**: a lofi space where you mix your own atmosphere from nine scenes and layers of ambient sound, with playlists from four services.
 
-**[Claude’s Dress Code](https://github.com/Simplypheyie96/claudes-dress-code)**: a plugin that changes how your chats look in the Claude desktop app. It has 20 colours, 16 moving boxes and 10 fonts, and each chat can have its own look, so you can tell them apart and find Claude's final answer quickly.
+**[Claude’s Dress Code](https://github.com/Simplypheyie96/claudes-dress-code)**: a plugin that changes how your Claude Code chats look in the Claude desktop app. It has 20 colours, 16 moving boxes and 10 fonts, and each chat can have its own look, so you can tell them apart and find Claude's final answer quickly.
 
 **[html-to-figma](https://github.com/Simplypheyie96/html-to-figma)**: a Figma plugin that turns any webpage into editable Figma frames.
 
