@@ -83,7 +83,7 @@ More of my design work is written up at **[feyidesigns.com](https://feyidesigns.
 
 <table border="0" cellpadding="12" cellspacing="0" width="100%">
 <tr>
-  <td width="400" valign="top">📚 <b>Reading</b><br/><!-- CURRENTLY-READING:START -->*The Gingerbread Bakery* · 56%<!-- CURRENTLY-READING:END --></td>
+  <td width="400" valign="top">📚 <b>Reading</b><br/><!-- CURRENTLY-READING:START -->*The Gingerbread Bakery* · 70%<!-- CURRENTLY-READING:END --></td>
   <td width="400" valign="top">🧠 <b>Learning</b><br/>Local-first apps and offline sync</td>
 </tr>
 <tr>
